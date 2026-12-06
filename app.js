@@ -301,7 +301,7 @@ document.addEventListener("DOMContentLoaded", () => {
    * Seleciona um Estado — busca dados frescos do servidor a cada clique
    */
   function selectState(uf) {
-    fetch('https://raw.githubusercontent.com/lucassarchis/mapa-saneamento-ufjf/main/data.js?t=' + Date.now(), { cache: 'no-store' })
+    fetch('https://raw.githubusercontent.com/katrynedutra/mapa-saneamento-ufjf/main/data.js?t=' + Date.now(), { cache: 'no-store' })
       .then(r => r.text())
       .then(js => {
         // Avalia o data.js em um escopo isolado e extrai os dados atualizados
@@ -560,7 +560,7 @@ document.addEventListener("DOMContentLoaded", () => {
   function initFeedbackForm() {
     if (!feedbackFormEl || !feedbackStateEl) return;
 
-    const DEST_EMAIL = "lucas.sarchis@gmail.com";
+    const DEST_EMAIL = "katryne.dutra@estudante.ufjf.br";
 
     // Preenche a lista de estados no select
     const sortedStates = Object.values(STATES_DATABASE).sort((a, b) => a.nome.localeCompare(b.nome));
