@@ -129,7 +129,7 @@ const STATES_DATABASE = {
         link: "http://www.siam.mg.gov.br/sla/consulta/viewNorma.do?id=54419",
         parametros: {
           SST: "≤ 100 mg/L (ou ≥ 70%)",
-          Ssed: "< 1,0 mL/L",
+          Ssed: "5",
           DQO: "≤ 180 mg/L (ou ≥ 70%)",
           DBO: "≤ 60 mg/L (ou ≥ 75%)",
           N_NH4: "≤ 20 mg/L",
