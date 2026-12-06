@@ -560,7 +560,7 @@ document.addEventListener("DOMContentLoaded", () => {
   function initFeedbackForm() {
     if (!feedbackFormEl || !feedbackStateEl) return;
 
-    const DEST_EMAIL = "katrynedlopes@egmail.com";
+    const DEST_EMAIL = "katrynedlopes@gmail.com";
 
     // Preenche a lista de estados no select
     const sortedStates = Object.values(STATES_DATABASE).sort((a, b) => a.nome.localeCompare(b.nome));
