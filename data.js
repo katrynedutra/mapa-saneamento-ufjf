@@ -346,8 +346,8 @@ const STATES_DATABASE = {
       regiao: "Sudeste",
       capital: "Rio de Janeiro",
       sinisa: {
-        ies0001: 69.2,
-        ies2004: 68.1
+        ies0001: 61.5,
+        ies2004: 81
       },
       lancamento: {
         norma: "RESOLUÇÃO CONEMA nº 90, de 08 de fevereiro de 2021.",
@@ -365,8 +365,8 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008\nRESOLUÇÃO CONAMA nº 420, de 28 de dezembro de 2009",
-        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545\n\nhttps://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
+        norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008RESOLUÇÃO CONAMA nº 420, de 28 de dezembro de 2009",
+        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Segue padrões federais.",
         parametros: {
