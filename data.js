@@ -478,8 +478,8 @@ const STATES_DATABASE = {
       regiao: "Sul",
       capital: "Porto Alegre",
       sinisa: {
-        ies0001: 36.8,
-        ies2004: 81.2
+        ies0001: 13.3,
+        ies2004: 89.2
       },
       lancamento: {
         norma: "RESOLUÇÃO CONSEMA nº 355/2017",
@@ -521,7 +521,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução CONSEMA nº 419, de 13 de fevereiro de 2020\nReúso (urbanos, industriais, agrícolas e florestais)",
+        norma: "Resolução CONSEMA nº 419, de 13 de fevereiro de 2020Reúso (urbanos, industriais, agrícolas e florestais)",
         link: "https://www.sema.rs.gov.br/upload/arquivos/202006/24135755-419-2020-estabelece-criterios-e-procedimentos-para-a-utilizacao-de-agua-de-reruso.pdf",
         modalidade: "Reúso (urbanos, industriais, agrícolas e florestais)",
         descricao: "Estabelece critérios e procedimentos para a utilização de água de reúso para fins urbanos, industriais, agrícolas e florestais no Estado do Rio Grande do Sul.",
