@@ -1864,8 +1864,8 @@ const STATES_DATABASE = {
       regiao: "Norte",
       capital: "Macapá",
       sinisa: {
-        ies0001: 11,
-        ies2004: 51.5
+        ies0001: 9,
+        ies2004: 100
       },
       lancamento: {
         norma: "RESOLUÇÃO CONAMA nº 430, de 13 de maio de 2011",
@@ -1883,8 +1883,8 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008\nRESOLUÇÃO CONAMA nº 420, de 28 de dezembro de 2009",
-        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545\n\nhttps://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
+        norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008RESOLUÇÃO CONAMA nº 420, de 28 de dezembro de 2009",
+        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Segue padrões federais.",
         parametros: {
