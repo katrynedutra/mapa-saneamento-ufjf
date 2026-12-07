@@ -1010,7 +1010,7 @@ const STATES_DATABASE = {
         ies2004: 99.4
       },
       lancamento: {
-        norma: "DELIBERAÇÃO CECA/MS nº 36, de 27 de junho de 2012",
+        norma: "DELIBERAÇÃO CECA/MS nº 36",
         link: "https://www.imasul.ms.gov.br/wp-content/uploads/2015/06/Delibera%C3%A7%C3%A3o_CECA_MS_N%C2%BA36_DE_27_de_junho_de_2012__Enquadramento..pdf",
         modalidade: "Águas superficiais",
         descricao: "Dispõe sobre a classificação dos corpos de água superficiais e estabelece diretrizes ambientais para o seu enquadramento, bem como, estabelece as diretrizes, condições e padrões de lançamento de efluentes no âmbito do Estado do Mato Grosso do Sul, e dá outras providências.",
@@ -1025,7 +1025,7 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008RESOLUÇÃO CONAMA nº 420, de 28 de dezembro de 2009",
+        norma: "Segue padrões federais.",
         link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Segue padrões federais.",
@@ -1049,7 +1049,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução CERH/MS N° 72, de 15 de agosto de 2022Reúso (não potável proveniente de ETE)",
+        norma: "Resolução CERH/MS N° 72 - Reúso (não potável proveniente de ETE)",
         link: "https://www.imasul.ms.gov.br/wp-content/uploads/2022/08/Resolucao-CERH-72-Reuso..pdf",
         modalidade: "Reúso (não potável proveniente de ETE)",
         descricao: "Estabelece diretrizes, modalidades e procedimentos para o reúso direto de água não potável, proveniente de Estações de Tratamento de Esgotos Sanitários (ETE) de sistemas públicos e privados e dá outras providências.",
