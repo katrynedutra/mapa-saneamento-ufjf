@@ -1538,8 +1538,8 @@ const STATES_DATABASE = {
         ies2004: 98
       },
       lancamento: {
-        norma: "RESOLUÇÃO CONAMA nº 430, de 13 de maio de 2011",
-        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=627",
+        norma: "Segue padrões federais.",
+        link: "",
         modalidade: "Águas superficiais",
         descricao: "Segue padrões federais.",
         parametros: {
@@ -1553,7 +1553,7 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO CONJUNTA CERH/CONSEMA nº 001, de 17 de maio de 2024",
+        norma: "RESOLUÇÃO CONJUNTA CERH/CONSEMA nº 001",
         link: "https://www.semarh.pi.gov.br/api/files/media/uploads/2025/03/31/9443c8f0-8d13-4c2a-ab8a-e40eeafaf4ec.pdf",
         modalidade: "Solo",
         descricao: "Dispõe sobre padrões e condições para lançamento de efluentes tratados em solo ou área verde, oriundos de Estações de Tratamento de Esgotos.",
