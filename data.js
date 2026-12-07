@@ -1138,8 +1138,8 @@ const STATES_DATABASE = {
       regiao: "Norte",
       capital: "Manaus",
       sinisa: {
-        ies0001: 32,
-        ies2004: 92
+        ies0001: 32.3,
+        ies2004: 92.2
       },
       lancamento: {
         norma: "RESOLUÇÃO CONAMA nº 430, de 13 de maio de 2011",
