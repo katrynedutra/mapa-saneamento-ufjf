@@ -1468,8 +1468,8 @@ const STATES_DATABASE = {
       regiao: "Nordeste",
       capital: "Maceió",
       sinisa: {
-        ies0001: 22,
-        ies2004: 86
+        ies0001: 22.3,
+        ies2004: 86.1
       },
       lancamento: {
         norma: "Instrução Normativa SEMARH Nº 1 DE 30/05/2018",
