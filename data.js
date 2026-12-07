@@ -214,8 +214,8 @@ const STATES_DATABASE = {
       regiao: "Sudeste",
       capital: "Belo Horizonte",
       sinisa: {
-        ies0001: 80,
-        ies2004: 80
+        ies0001: 78.4,
+        ies2004: 62
       },
       lancamento: {
         norma: "DELIBERAÇÃO NORMATIVA CONJUNTA COPAM-CERH/MG nº 8, de 21 de novembro de 2022.",
@@ -233,8 +233,8 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008\nRESOLUÇÃO CONAMA nº 420, de 28 de dezembro de 2009",
-        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545\n\nhttps://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
+        norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008RESOLUÇÃO CONAMA nº 420, de 28 de dezembro de 2009",
+        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Segue padrões federais.",
         parametros: {
@@ -257,7 +257,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Deliberação Normativa CERH-MG nº 65, de 18 de junho de 2020\nReúso (não potável proveniente de ETE)",
+        norma: "Deliberação Normativa CERH-MG nº 65, de 18 de junho de 2020Reúso (não potável proveniente de ETE)",
         link: "https://www.siam.mg.gov.br/sla/download.pdf?idNorma=52040",
         modalidade: "Reúso (não potável proveniente de ETE)",
         descricao: "Estabelece diretrizes, modalidades e procedimentos para o reúso direto de água não potável, proveniente de Estações de Tratamento de Esgotos Sanitários (ETE) de sistemas públicos e privados e dá outras providências.",
