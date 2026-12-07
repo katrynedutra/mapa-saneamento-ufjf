@@ -743,7 +743,7 @@ const STATES_DATABASE = {
       capital: "Salvador",
       sinisa: {
         ies0001: 44,
-        ies2004: 83
+        ies2004: 83.9
       },
       lancamento: {
         norma: "PORTARIA INEMA Nº 32.958 DE 26 DE MARÇO DE 2025",
