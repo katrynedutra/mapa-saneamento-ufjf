@@ -284,8 +284,8 @@ const STATES_DATABASE = {
         ies2004: 89
       },
       lancamento: {
-        norma: "DECRETO nº 8.468, de 08 de setembro de 1976DECISÃO DE DIRETORIA nº 112-E, de 09 de abril de 2013",
-        link: "https://admin.cms.sp.gov.br/dx/api/dam/v1/collections/c56c18ac-60c4-4ffd-ae44-54536725d05f/items/23909ebf-41e8-456a-918b-7ad49cad8205/renditions/1396d47c-52f8-4298-aa07-0013450c7c95?binary=truehttps://admin.cms.sp.gov.br/dx/api/dam/v1/collections/c56c18ac-60c4-4ffd-ae44-54536725d05f/items/fff10a81-0332-4abb-b29d-cbad4602e1df/renditions/2459673e-1fce-47ee-8db2-753baf3b1726?binary=true",
+        norma: "DECRETO nº 8.468 / DECISÃO DE DIRETORIA nº 112-E, de 09 de abril de 2013",
+        link: "https://admin.cms.sp.gov.br/dx/api/dam/v1/collections/c56c18ac-60c4-4ffd-ae44-54536725d05f/items/23909ebf-41e8-456a-918b-7ad49cad8205/renditions/1396d47c-52f8-4298-aa07-0013450c7c95?binary=true / https://admin.cms.sp.gov.br/dx/api/dam/v1/collections/c56c18ac-60c4-4ffd-ae44-54536725d05f/items/fff10a81-0332-4abb-b29d-cbad4602e1df/renditions/2459673e-1fce-47ee-8db2-753baf3b1726?binary=true",
         modalidade: "Águas superficiais",
         descricao: "Dispõe sobre a prevenção e o controle da poluição do meio ambiente.\nDispõe sobre o estabelecimento dos valores limites do parâmetro Escherichia coli (E.coli), para avaliação da qualidade dos corpos de águas do território do Estado de São Paulo.",
         parametros: {
@@ -299,7 +299,7 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "DECISÃO DE DIRETORIA nº 195-E, de 23 de novembro de 2005",
+        norma: "DECISÃO DE DIRETORIA nº 195-E",
         link: "https://admin.cms.sp.gov.br/files/Estadual_1/tabela_valores_2005.pdf",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Dispõe sobre a aprovação dos Valores Orientadores para Solos e Águas Subterrâneas no Estado de São Paulo – 2005, em substituição aos Valores Orientadores de 2001, e dá outras providências.",
@@ -323,7 +323,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução Conjunta SES/SIMA nº 01, de 13 de fevereiro de 2020Reúso (não potável proveniente de ETE)",
+        norma: "Resolução Conjunta SES/SIMA nº 01 - Reúso (não potável proveniente de ETE)",
         link: "https://smastr16.blob.core.windows.net/legislacao/Resolucoes_conjuntas/Resolucao_SIMA_SES_01_2020.pdf",
         modalidade: "Reúso (não potável proveniente de ETE)",
         descricao: "Disciplina o reúso direto não potável de água, para fins urbanos, proveniente de Estações de Tratamento de Esgoto Sanitário e dá providências correlatas.",
