@@ -129,7 +129,7 @@ const BRASIL_DATA = {
     ies2004: 85
   },
   lancamento: {
-    norma: "RESOLUÇÃO CONAMA nº 430, de 13 de maio de 2011",
+    norma: "RESOLUÇÃO CONAMA nº 430",
     link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=627",
     modalidade: "Águas superficiais",
     descricao: "Dispõe sobre as condições e padrões de lançamento de efluentes, complementa e altera a Resolução nº 357, de 17 de março de 2005, do Conselho Nacional do Meio Ambiente-CONAMA.",
@@ -144,8 +144,8 @@ const BRASIL_DATA = {
     }
   },
   infiltracao: {
-    norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008",
-    link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545",
+    norma: "RESOLUÇÃO CONAMA nº 396 / RESOLUÇÃO CONAMA nº 420",
+    link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545  https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
     modalidade: "Águas subterrâneas",
     descricao: "Dispõe sobre a classificação e diretrizes ambientais para o enquadramento das águas subterrâneas e dá outras providências.",
     parametros: {
@@ -190,7 +190,7 @@ const BRASIL_DATA = {
     ]
   },
   reuso: {
-    norma: "Minuta Limpa RESOLUÇÃO CONJUNTA CNRH/CONAMA Nº 001, DE XX DE XXXXXXX DE 2026Resolução aprovada, porém não publicada. Aguardar publicação oficial para uso efetivo.",
+    norma: "Minuta Limpa RESOLUÇÃO CONJUNTA CNRH/CONAMA - Resolução aprovada, porém não publicada. Aguardar publicação oficial para uso efetivo.",
     link: "https://integracao-my.sharepoint.com/personal/cnrh_integracao_gov_br/_layouts/15/onedrive.aspx?ga=1&LOF=1&id=%2Fpersonal%2Fcnrh_integracao_gov_br%2FDocuments%2FReunioes%20Plenarias%20CNRH%2F61%C2%AA%20Reuni%C3%A3o%20Extraordin%C3%A1ria%20-%2001%2E09%2E26%2FMinuta%20Resolu%C3%A7%C3%A3o%20CONAMA%20e%20CNRH%20-%20CTAJ%20Limpa%2Epdf&parent=%2Fpersonal%2Fcnrh_integracao_gov_br%2FDocuments%2FReunioes%20Plenarias%20CNRH%2F61%C2%AA%20Reuni%C3%A3o%20Extraordin%C3%A1ria%20-%2001%2E09%2E26",
     modalidade: "Reúso (não potável)",
     descricao: "Estabelece modalidades, diretrizes, critérios gerais e parâmetros mínimos de qualidade para a prática de reúso direto não potável de água proveniente de efluente sanitário tratado em estações de tratamento de esgoto de sistemas públicos de esgotamento sanitário.",
