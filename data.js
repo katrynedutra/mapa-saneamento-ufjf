@@ -1864,7 +1864,7 @@ const STATES_DATABASE = {
       regiao: "Norte",
       capital: "Macapá",
       sinisa: {
-        ies0001: 9,
+        ies0001: 9.3,
         ies2004: 100
       },
       lancamento: {
