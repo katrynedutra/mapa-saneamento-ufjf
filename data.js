@@ -416,7 +416,7 @@ const STATES_DATABASE = {
         ies2004: 99.9
       },
       lancamento: {
-        norma: "RESOLUÇÃO SEMA nº 21, de 22 de abril de 2009",
+        norma: "RESOLUÇÃO SEMA nº 21",
         link: "https://www.legisweb.com.br/legislacao/?id=144291",
         modalidade: "Águas superficiais",
         descricao: "Dispõe sobre licenciamento ambiental, estabelece condições e padrões ambientais e dá outras providências, para empreendimentos de saneamento.",
@@ -431,8 +431,8 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008RESOLUÇÃO CONAMA nº 420, de 28 de dezembro de 2009",
-        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
+        norma: "Segue padrões federais.",
+        link: "",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Segue padrões federais.",
         parametros: {
@@ -455,7 +455,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução CERH nº 22, de 19 de junho de 2023Reúso (não potável proveniente de ETE)",
+        norma: "Resolução CERH nº 22 - Reúso (não potável proveniente de ETE)",
         link: "https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=303164&indice=1&totalRegistros=4&anoSpan=2024&anoSelecionado=2023&mesSelecionado=0&isPaginado=true",
         modalidade: "Reúso (não potável proveniente de ETE)",
         descricao: "Estabelece diretrizes e critérios gerais para reúso de água proveniente de efluentes tratados de origem sanitária ou industrial, para fins urbanos, agrícolas, florestais, ambientais e industriais no Paraná.",
