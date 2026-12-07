@@ -478,8 +478,8 @@ const STATES_DATABASE = {
       regiao: "Sul",
       capital: "Porto Alegre",
       sinisa: {
-        ies0001: 13.3,
-        ies2004: 89.2
+        ies0001: 47.8,
+        ies2004: 78.2
       },
       lancamento: {
         norma: "RESOLUÇÃO CONSEMA nº 355/2017",
