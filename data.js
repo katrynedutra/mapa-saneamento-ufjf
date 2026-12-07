@@ -812,7 +812,7 @@ const STATES_DATABASE = {
         ies2004: 93.1
       },
       lancamento: {
-        norma: "RESOLUÇÃO COEMA Nº02, de 02 de fevereiro de 2017.",
+        norma: "RESOLUÇÃO COEMA Nº02",
         link: "https://www.ce.gov.br/semace/wp-content/uploads/sites/73/2019/09/COEMA-02-2017.pdf",
         modalidade: "Águas superficiais",
         descricao: "DISPÕE SOBRE PADRÕES E CONDIÇÕES PARA LANÇAMENTO DE EFLUENTES LÍQUIDOS GERADOS POR FONTES POLUIDORAS, REVOGA AS PORTARIAS SEMACE Nº154, DE 22 DE JULHO DE 2002 E Nº111, DE 05 DE ABRIL DE 2011, E ALTERA A PORTARIA SEMACE Nº151, DE 25 DE NOVEMBRO DE 2002",
@@ -827,7 +827,7 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO COEMA Nº02, de 02 de fevereiro de 2017.",
+        norma: "RESOLUÇÃO COEMA Nº02",
         link: "https://www.ce.gov.br/semace/wp-content/uploads/sites/73/2019/09/COEMA-02-2017.pdf",
         modalidade: "Solo",
         descricao: "DISPÕE SOBRE PADRÕES E CONDIÇÕES PARA LANÇAMENTO DE EFLUENTES LÍQUIDOS GERADOS POR FONTES POLUIDORAS, REVOGA AS PORTARIAS SEMACE Nº154, DE 22 DE JULHO DE 2002 E Nº111, DE 05 DE ABRIL DE 2011, E ALTERA A PORTARIA SEMACE Nº151, DE 25 DE NOVEMBRO DE 2002",
@@ -851,8 +851,8 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução COEMA nº 02, de 02 de fevereiro de 2017Reúso",
-        link: "",
+        norma: "RESOLUÇÃO COEMA Nº02",
+        link: "https://www.ce.gov.br/semace/wp-content/uploads/sites/73/2019/09/COEMA-02-2017.pdf",
         modalidade: "Reúso",
         descricao: "Dispõe sobre padrões e condições para lançamento de efluentes líquidos gerados por fontes poluidoras, revoga as Portarias SEMACE nº 154, de 22 de julho de 2002, e nº 111, de 05 de abril de 2011, e altera a Portaria SEMACE nº 151, de 25 de novembro de 2002.",
         parametros: {
