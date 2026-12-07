@@ -1732,8 +1732,8 @@ const STATES_DATABASE = {
       regiao: "Norte",
       capital: "Rio Branco",
       sinisa: {
-        ies0001: 14.6,
-        ies2004: 56.4
+        ies0001: 11,
+        ies2004: 55
       },
       lancamento: {
         norma: "RESOLUÇÃO CONAMA nº 430, de 13 de maio de 2011",
