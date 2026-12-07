@@ -1733,7 +1733,7 @@ const STATES_DATABASE = {
       capital: "Rio Branco",
       sinisa: {
         ies0001: 11,
-        ies2004: 55
+        ies2004: 55.7
       },
       lancamento: {
         norma: "RESOLUÇÃO CONAMA nº 430, de 13 de maio de 2011",
