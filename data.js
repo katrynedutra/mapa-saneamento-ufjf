@@ -808,8 +808,8 @@ const STATES_DATABASE = {
       regiao: "Nordeste",
       capital: "Fortaleza",
       sinisa: {
-        ies0001: 47.6,
-        ies2004: 75.4
+        ies0001: 32.6,
+        ies2004: 93.1
       },
       lancamento: {
         norma: "RESOLUÇÃO COEMA Nº02, de 02 de fevereiro de 2017.",
@@ -851,7 +851,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução COEMA nº 02, de 02 de fevereiro de 2017\nReúso",
+        norma: "Resolução COEMA nº 02, de 02 de fevereiro de 2017Reúso",
         link: "",
         modalidade: "Reúso",
         descricao: "Dispõe sobre padrões e condições para lançamento de efluentes líquidos gerados por fontes poluidoras, revoga as Portarias SEMACE nº 154, de 22 de julho de 2002, e nº 111, de 05 de abril de 2011, e altera a Portaria SEMACE nº 151, de 25 de novembro de 2002.",
