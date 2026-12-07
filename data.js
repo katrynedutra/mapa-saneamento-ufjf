@@ -1026,7 +1026,7 @@ const STATES_DATABASE = {
       },
       infiltracao: {
         norma: "Segue padrões federais.",
-        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
+        link: "",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Segue padrões federais.",
         parametros: {
