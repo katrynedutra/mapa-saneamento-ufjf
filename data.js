@@ -548,8 +548,8 @@ const STATES_DATABASE = {
         ies2004: 98.2
       },
       lancamento: {
-        norma: "RESOLUÇÃO CONSEMA n° 299, de 02 de dezembro de 2025.RESOLUÇÃO CONSEMA n° 182, de 06 de agosto de 2021.",
-        link: "https://www.sema.rs.gov.br/upload/arquivos/201707/19110149-355-2017-criterios-e-padroes-de-emissao-de-efluentes-liquidos.pdfhttps://www.google.com/url?q=https://www.semae.sc.gov.br/download/resolucao-consema-n-182/%23&sa=D&source=editors&ust=1796354612304065&usg=AOvVaw1GZ_Vwr8MOcztaxEd0dT8V",
+        norma: "RESOLUÇÃO CONSEMA n° 299 / RESOLUÇÃO CONSEMA n° 182",
+        link: "https://www.sema.rs.gov.br/upload/arquivos/201707/19110149-355-2017-criterios-e-padroes-de-emissao-de-efluentes-liquidos.pdf / https://www.google.com/url?q=https://www.semae.sc.gov.br/download/resolucao-consema-n-182/%23&sa=D&source=editors&ust=1796354612304065&usg=AOvVaw1GZ_Vwr8MOcztaxEd0dT8V",
         modalidade: "Águas superficiais",
         descricao: "Dispõe sobre os padrões e parâmetros de controle para o lançamento de efluentes industriais e similares, assim como efluentes sanitários provenientes de sistemas não regulados por Agências Reguladoras de Saneamento Básico, direta ou indiretamente, em corpos de água interiores, lagunas, estuários e mar, e dá outras providências.\nEstabelece as diretrizes para os padrões de lançamento de esgotos domésticos de sistemas de tratamento públicos e privados.",
         parametros: {
@@ -563,7 +563,7 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO CONSEMA n° 182, de 06 de agosto de 2021.",
+        norma: "RESOLUÇÃO CONSEMA n° 182",
         link: "https://www.semae.sc.gov.br/download/resolucao-consema-n-182/#",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Estabelece as diretrizes para os padrões de lançamento de esgotos domésticos de sistemas de tratamento públicos e privados.",
