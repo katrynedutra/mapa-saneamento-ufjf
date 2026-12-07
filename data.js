@@ -1143,7 +1143,7 @@ const STATES_DATABASE = {
       },
       lancamento: {
         norma: "Segue padrões federais.",
-        link: "",
+        link: ".",
         modalidade: "Águas superficiais",
         descricao: "Segue padrões federais.",
         parametros: {
