@@ -1534,8 +1534,8 @@ const STATES_DATABASE = {
       regiao: "Nordeste",
       capital: "Teresina",
       sinisa: {
-        ies0001: 19.4,
-        ies2004: 67.2
+        ies0001: 54.2,
+        ies2004: 98
       },
       lancamento: {
         norma: "RESOLUÇÃO CONAMA nº 430, de 13 de maio de 2011",
