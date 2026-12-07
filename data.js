@@ -350,7 +350,7 @@ const STATES_DATABASE = {
         ies2004: 81
       },
       lancamento: {
-        norma: "RESOLUÇÃO CONEMA nº 90, de 08 de fevereiro de 2021.",
+        norma: "RESOLUÇÃO CONEMA nº 90",
         link: "https://www.inea.rj.gov.br/wp-content/uploads/2021/03/NOP-INEA-45.pdf",
         modalidade: "Águas superficiais",
         descricao: "Aprova a NOP-INEA-45, que estabelece critérios e padrões de lançamento de esgoto sanitário.",
@@ -365,8 +365,8 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO CONAMA nº 396, de 3 de abril de 2008RESOLUÇÃO CONAMA nº 420, de 28 de dezembro de 2009",
-        link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
+        norma: "Segue padrões federais.",
+        link: "",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Segue padrões federais.",
         parametros: {
