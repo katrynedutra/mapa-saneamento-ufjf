@@ -1553,7 +1553,7 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "RESOLUÇÃO CONJUNTA CERH/CONSEMA nº 001",
+        norma: "RESOLUÇÃO CONJUNTA CERH/CONSEMA Nº 1, DE 17 DE MAIO DE 2024",
         link: "https://www.semarh.pi.gov.br/api/files/media/uploads/2025/03/31/9443c8f0-8d13-4c2a-ab8a-e40eeafaf4ec.pdf",
         modalidade: "Solo",
         descricao: "Dispõe sobre padrões e condições para lançamento de efluentes tratados em solo ou área verde, oriundos de Estações de Tratamento de Esgotos.",
