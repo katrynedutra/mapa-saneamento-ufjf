@@ -129,7 +129,7 @@ const BRASIL_DATA = {
     ies2004: 85
   },
   lancamento: {
-    norma: "RESOLUÇÃO CONAMA nº 430",
+    norma: "RESOLUÇÃO CONAMA Nº430, DE13 DE MAIO DE 2011",
     link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=627",
     modalidade: "Águas superficiais",
     descricao: "Dispõe sobre as condições e padrões de lançamento de efluentes, complementa e altera a Resolução nº 357, de 17 de março de 2005, do Conselho Nacional do Meio Ambiente-CONAMA.",
@@ -144,7 +144,7 @@ const BRASIL_DATA = {
     }
   },
   infiltracao: {
-    norma: "RESOLUÇÃO CONAMA nº 396 / RESOLUÇÃO CONAMA nº 420",
+    norma: "RESOLUÇÃO CONAMA Nº 396, DE 3 DE ABRIL DE 2008 / RESOLUÇÃO CONAMA Nº 420, DE 28 DE DEZEMBRO DE 2009",
     link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=545  https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=601",
     modalidade: "Águas subterrâneas",
     descricao: "Dispõe sobre a classificação e diretrizes ambientais para o enquadramento das águas subterrâneas e dá outras providências.",
