@@ -746,7 +746,7 @@ const STATES_DATABASE = {
         ies2004: 83.9
       },
       lancamento: {
-        norma: "PORTARIA INEMA nº 32.958",
+        norma: "PORTARIA INEMA Nº 32.958 DE 26 DE MARÇO DE 2025",
         link: "https://dool.egba.ba.gov.br/ver-html/19745/#e:19745",
         modalidade: "Águas superficiais",
         descricao: "Dispõe sobre critérios técnicos referentes à outorga de lançamento de efluentes, estabelece metas progressivas de melhoria da qualidade da água para fins de outorga para lançamento de efluentes e revoga a Portaria INEMA Nº 17.280 de 20 de novembro de 2018.",
@@ -785,7 +785,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução CONERH nº 75 - Reúso (agrícola/florestal)",
+        norma: "\"RESOLUÇÃO CONERH Nº 75, DE 29 DE JULHO DE 2010 Reúso (agrícola/florestal)\"",
         link: "https://www.legisweb.com.br/legislacao/?id=121578#:~:text=Estabelece%20procedimentos%20para%20disciplinar%20a,modalidade%20agrícola%20e%2Fou%20florestal.",
         modalidade: "Reúso (agrícola/florestal)",
         descricao: "Estabelece procedimentos para disciplinar a prática de reúso direto não potável de água na modalidade agrícola e/ou florestal, com base na Resolução CNRH nº 54/2005.",
