@@ -190,8 +190,8 @@ const BRASIL_DATA = {
     ]
   },
   reuso: {
-    norma: "Minuta Limpa RESOLUÇÃO CONJUNTA CNRH/CONAMA - Resolução aprovada, porém não publicada. Aguardar publicação oficial para uso efetivo.",
-    link: "https://integracao-my.sharepoint.com/personal/cnrh_integracao_gov_br/_layouts/15/onedrive.aspx?ga=1&LOF=1&id=%2Fpersonal%2Fcnrh_integracao_gov_br%2FDocuments%2FReunioes%20Plenarias%20CNRH%2F61%C2%AA%20Reuni%C3%A3o%20Extraordin%C3%A1ria%20-%2001%2E09%2E26%2FMinuta%20Resolu%C3%A7%C3%A3o%20CONAMA%20e%20CNRH%20-%20CTAJ%20Limpa%2Epdf&parent=%2Fpersonal%2Fcnrh_integracao_gov_br%2FDocuments%2FReunioes%20Plenarias%20CNRH%2F61%C2%AA%20Reuni%C3%A3o%20Extraordin%C3%A1ria%20-%2001%2E09%2E26",
+    norma: "RESOLUÇÃO CONJUNTA CNRH/CONAMA Nº 1, DE 27 DE NOVEMBRO DE 2026",
+    link: "https://conama.mma.gov.br/index.php?option=com_sisconama&task=arquivo.download&id=866",
     modalidade: "Reúso (não potável)",
     descricao: "Estabelece modalidades, diretrizes, critérios gerais e parâmetros mínimos de qualidade para a prática de reúso direto não potável de água proveniente de efluente sanitário tratado em estações de tratamento de esgoto de sistemas públicos de esgotamento sanitário.",
     parametros: {
