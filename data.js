@@ -1010,7 +1010,7 @@ const STATES_DATABASE = {
         ies2004: 99.4
       },
       lancamento: {
-        norma: "DELIBERAÇÃO CECA/MS nº 36",
+        norma: "DELIBERAÇÃO CECA/MS Nº 36, DE 27 DE JUNHO DE 2012",
         link: "https://www.imasul.ms.gov.br/wp-content/uploads/2015/06/Delibera%C3%A7%C3%A3o_CECA_MS_N%C2%BA36_DE_27_de_junho_de_2012__Enquadramento..pdf",
         modalidade: "Águas superficiais",
         descricao: "Dispõe sobre a classificação dos corpos de água superficiais e estabelece diretrizes ambientais para o seu enquadramento, bem como, estabelece as diretrizes, condições e padrões de lançamento de efluentes no âmbito do Estado do Mato Grosso do Sul, e dá outras providências.",
@@ -1049,7 +1049,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução CERH/MS N° 72 - Reúso (não potável proveniente de ETE)",
+        norma: "RESOLUÇÃO CERH/MS N° 72, DE 15 DE AGOSTO DE 2022  Reúso (não potável proveniente de ETE)",
         link: "https://www.imasul.ms.gov.br/wp-content/uploads/2022/08/Resolucao-CERH-72-Reuso..pdf",
         modalidade: "Reúso (não potável proveniente de ETE)",
         descricao: "Estabelece diretrizes, modalidades e procedimentos para o reúso direto de água não potável, proveniente de Estações de Tratamento de Esgotos Sanitários (ETE) de sistemas públicos e privados e dá outras providências.",
