@@ -1340,7 +1340,7 @@ const STATES_DATABASE = {
         ies2004: 74.6
       },
       lancamento: {
-        norma: "DELIBERAÇÃO COPAM N.º 006",
+        norma: "DELIBERAÇÃO Nº 6, DE 24 DE FEVEREIRO DE 1988",
         link: "https://sudema.pb.gov.br/institucional/copam-1/deliberacoes/anteriores/deeefe-1.pdf",
         modalidade: "Águas superficiais",
         descricao: "DELIBERA:\nArt. 1º. Fica Aprovado a NT 301 – Critérios e padrões para lançamento de efluentes líquidos e a JN – 302.",
