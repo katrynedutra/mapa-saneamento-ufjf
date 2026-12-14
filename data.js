@@ -1472,7 +1472,7 @@ const STATES_DATABASE = {
         ies2004: 86.1
       },
       lancamento: {
-        norma: "Instrução Normativa SEMARH nº 01",
+        norma: "INSTRUÇÃO NORMATIVA SEMARH Nº 1, DE 30 DE MAIO DE 2018",
         link: "https://www.legisweb.com.br/legislacao/?id=360760",
         modalidade: "Águas superficiais",
         descricao: "Estabelece critérios e padrões de lançamento para análise técnica de outorga na modalidade lançamento de efluentes no Estado de Alagoas.",
