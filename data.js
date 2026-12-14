@@ -416,7 +416,7 @@ const STATES_DATABASE = {
         ies2004: 99.9
       },
       lancamento: {
-        norma: "RESOLUÇÃO SEMA nº 21",
+        norma: "RESOLUÇÃO SEMA Nº 21, DE 22 DE ABRIL DE 2009",
         link: "https://www.legisweb.com.br/legislacao/?id=144291",
         modalidade: "Águas superficiais",
         descricao: "Dispõe sobre licenciamento ambiental, estabelece condições e padrões ambientais e dá outras providências, para empreendimentos de saneamento.",
@@ -455,7 +455,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução CERH nº 22 - Reúso (não potável proveniente de ETE)",
+        norma: "RESOLUÇÃO CERH Nº 22, DE 19 DE JUNHO DE 2023  Reúso (não potável proveniente de ETE)",
         link: "https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=303164&indice=1&totalRegistros=4&anoSpan=2024&anoSelecionado=2023&mesSelecionado=0&isPaginado=true",
         modalidade: "Reúso (não potável proveniente de ETE)",
         descricao: "Estabelece diretrizes e critérios gerais para reúso de água proveniente de efluentes tratados de origem sanitária ou industrial, para fins urbanos, agrícolas, florestais, ambientais e industriais no Paraná.",
