@@ -218,7 +218,7 @@ const STATES_DATABASE = {
         ies2004: 62
       },
       lancamento: {
-        norma: "DN CONJUNTA COPAM-CERH/MG nº 8",
+        norma: "DELIBERAÇÃO NORMATIVA CONJUNTA COPAM-CERH/MG Nº 8, DE 21 DE NOVEMBRO DE 2022",
         link: "https://www.siam.mg.gov.br/sla/download.pdf?idNorma=56521",
         modalidade: "Águas superficiais",
         descricao: "Dispõe sobre a classificação dos corpos de água e diretrizes ambientais para o seu enquadramento, bem como estabelece as condições e padrões de lançamento de efluentes, e dá outras providências.",
@@ -257,7 +257,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "DN CERH-MG nº 65 - Reúso (não potável proveniente de ETE)",
+        norma: "DELIBERAÇÃO NORMATIVA CERH-MG Nº 65, DE 18 DE JUNHO DE 2020 Reúso (não potável proveniente de ETE)",
         link: "https://www.siam.mg.gov.br/sla/download.pdf?idNorma=52040",
         modalidade: "Reúso (não potável proveniente de ETE)",
         descricao: "Estabelece diretrizes, modalidades e procedimentos para o reúso direto de água não potável, proveniente de Estações de Tratamento de Esgotos Sanitários (ETE) de sistemas públicos e privados e dá outras providências.",
