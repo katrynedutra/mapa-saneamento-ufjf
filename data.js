@@ -482,7 +482,7 @@ const STATES_DATABASE = {
         ies2004: 78.2
       },
       lancamento: {
-        norma: "RESOLUÇÃO CONSEMA nº 355",
+        norma: "RESOLUÇÃO CONSEMA Nº 355, DE 13 DE JULHO DE 2017",
         link: "https://www.sema.rs.gov.br/upload/arquivos/201707/19110149-355-2017-criterios-e-padroes-de-emissao-de-efluentes-liquidos.pdf",
         modalidade: "Águas superficiais",
         descricao: "Dispõe sobre os critérios e padrões de emissão de efluentes líquidos para as fontes geradoras que lancem seus efluentes em águas superficiais no Estado do Rio Grande do Sul.",
@@ -497,7 +497,7 @@ const STATES_DATABASE = {
         }
       },
       infiltracao: {
-        norma: "PORTARIA FEPAM nº 555",
+        norma: "PORTARIA FEPAM Nº 555, DE 10 DE OUTUBRO DE 2025",
         link: "https://ww3.fepam.rs.gov.br/legislacao/arq/Materia1333291.pdf",
         modalidade: "Solo e águas subterrâneas",
         descricao: "Dispõe sobre os critérios para disposição final de efluentes líquidos sanitários e efluentes líquidos industriais em solo no Estado do Rio Grande do Sul, no âmbito da FEPAM.",
@@ -521,7 +521,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Resolução CONSEMA nº 419 - Reúso (urbanos, industriais, agrícolas e florestais)",
+        norma: "RESOLUÇÃO CONSEMA Nº 419, DE 13 DE FEVEREIRO DE 2020 Reúso (urbanos, industriais, agrícolas e florestais)",
         link: "https://www.sema.rs.gov.br/upload/arquivos/202006/24135755-419-2020-estabelece-criterios-e-procedimentos-para-a-utilizacao-de-agua-de-reruso.pdf",
         modalidade: "Reúso (urbanos, industriais, agrícolas e florestais)",
         descricao: "Estabelece critérios e procedimentos para a utilização de água de reúso para fins urbanos, industriais, agrícolas e florestais no Estado do Rio Grande do Sul.",
