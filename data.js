@@ -130,7 +130,7 @@ const BRASIL_DATA = {
   },
   lancamento: {
     norma: "RESOLUÇÃO CONAMA Nº430, DE 13 DE MAIO DE 2011",
-    link: "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=627",
+    link: "https://conama.mma.gov.br/index.php?option=com_sisconama&task=arquivo.download&id=873",
     modalidade: "Águas superficiais",
     descricao: "Dispõe sobre as condições e padrões de lançamento de efluentes, complementa e altera a Resolução nº 357, de 17 de março de 2005, do Conselho Nacional do Meio Ambiente-CONAMA.",
     parametros: {
