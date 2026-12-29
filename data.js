@@ -785,7 +785,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "\"RESOLUÇÃO CONERH Nº 75, DE 29 DE JULHO DE 2010 Reúso (agrícola/florestal)\"",
+        norma: "RESOLUÇÃO CONERH Nº 75, DE 29 DE JULHO DE 2010 Reúso (agrícola/florestal)",
         link: "https://www.legisweb.com.br/legislacao/?id=121578#:~:text=Estabelece%20procedimentos%20para%20disciplinar%20a,modalidade%20agrícola%20e%2Fou%20florestal.",
         modalidade: "Reúso (agrícola/florestal)",
         descricao: "Estabelece procedimentos para disciplinar a prática de reúso direto não potável de água na modalidade agrícola e/ou florestal, com base na Resolução CNRH nº 54/2005.",
