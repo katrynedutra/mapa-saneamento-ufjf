@@ -1973,7 +1973,7 @@ const STATES_DATABASE = {
         }
       },
       reuso: {
-        norma: "Não há normativo vigente que dispõe de padrões e condições de reúso de efluentes",
+        norma: "Segue padrões federais.",
         link: "",
         modalidade: "Reúso",
         descricao: "-",
