@@ -129,7 +129,7 @@ const BRASIL_DATA = {
     ies2004: 85
   },
   lancamento: {
-    norma: "RESOLUÇÃO CONAMA Nº430, DE 13 DE MAIO DE 2011",
+    norma: "RESOLUÇÃO CONAMA Nº 520, DE 15 DE DEZEMBRO DE 2026",
     link: "https://conama.mma.gov.br/index.php?option=com_sisconama&task=arquivo.download&id=873",
     modalidade: "Águas superficiais",
     descricao: "Dispõe sobre as condições e padrões de lançamento de efluentes, complementa e altera a Resolução nº 357, de 17 de março de 2005, do Conselho Nacional do Meio Ambiente-CONAMA.",
@@ -137,9 +137,9 @@ const BRASIL_DATA = {
       SST: "-",
       Ssed: "≤ 1 mL/L",
       DQO: "-",
-      DBO: "≤ 120 mg/L ou remoção ≥ 60%",
-      N_NH4: "-",
-      Ptotal: "-",
+      DBO: "Conforme equivalente populacional (hab.):\n≤ 90 mg/L ou remoção ≥ 70% (EP < 10 mil)\n≤ 90 mg/L ou remoção ≥ 70% (10 mil ≤ EP < 100 mil)\n≤ 60 mg/L ou remoção ≥ 80% (EP ≥ 100 mil)",
+      N_NH4: "Conforme equivalente populacional (hab.):\nConforme classe do corpo receptor considerando a concentração resultante após a zona de mistura, na vazão de referência (EP < 10 mil)\n≤ 30 mg/L ou remoção ≥ 40% (10 mil ≤ EP < 100 mil)\n≤ 20 mg/L ou remoção ≥ 80% (EP ≥ 100 mil)",
+      Ptotal: "Conforme equivalente populacional (hab.):\nConforme classe do corpo receptor considerando a concentração resultante após a zona de mistura, na vazão de referência (EP < 10 mil)\n≤ 6 mg/L ou remoção ≥ 50% (10 mil ≤ EP < 100 mil)\n≤ 4 mg/L ou remoção ≥ 80% (EP ≥ 100 mil)",
       Coliformes: "-"
     }
   },
